@@ -1,0 +1,9 @@
+Team Name : DescriberProblem Statement : AI for Learning &amp; Developer ProductivityTeam Leader Name : Piyush Kheria 
+Technologies used    
+Traditional coding practice platforms focus on delivering solutions rather than correcting how learners think, causing students and professionals to repeatedly make the same conceptual mistakes in problem-solving.This project addresses the lack of intuition-driven, in-context guidance by embedding an AI coach that identifies misconceptions and builds correct reasoning directly while the user is coding. It asks questions and challenges , instead of giving hints or direct answers .BRIEF ABOUT PROJECT
+DistinctivenessHow It SolvesUSPExisting platforms give answers; our platform builds intuitionExisting tools explain what works; our platform explains why thinking failedExisting learning is solution-centric; our approach is misconception-centricExisting systems operate outside coding flow; ours works inside VS Code .Uses Socratic questioning and guided debugging instead of revealing solutionsObserves real-time coding behavior and intervenes at critical learning momentsForces active debugging and reasoning to reinforce understandingStores learning events and analyzes improvement across sessionsIntuition-first AI coach rather than an answer-generating AIZero context switching for the learnerMisconception-based learning systemWrong-code challenge mechanism (rare in existing tools)Progress measured by reduction in repeated mistakesDistraction-free learning with post-session insights
+FEATURES
+FEATURES
+USE-CASE DIAGRAM
+WIREFRAME
+Architecture diagram 
